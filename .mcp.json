@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-news-site-article-archive"
+        "@mambalabsdev/mcp-news-site-article-archive@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
