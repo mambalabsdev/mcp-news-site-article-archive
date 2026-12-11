@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Collect articles from news sites by date range",
     description:
-      "Find the articles a named news site published in a past date range, from its sitemaps and the Internet Archive capture index, and return full text, published date, title, author, and section. Paywalled and refused pages return a free row with no text. No browser, so sites built by JavaScript return little. Pay per event on Apify: 0.003 USD per article.",
+      "Find the articles a named news site published in a past date range, from its sitemaps and the Internet Archive capture index, and return full text, published date, title, author, and section. Paywalled and refused pages return a free row with no text. No browser, so sites built by JavaScript return little. Pay per event on Apify: 0.003 USD per article. Article rows carry reading_time_minutes; site summary rows carry articles_per_month_json.",
     annotations: {
       title: "Collect articles from news sites by date range",
       readOnlyHint: false,
