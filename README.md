@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs News Site Article Archive actor on Apify. Full article text and dates from named news sites across a past date range.
 
+![News Site Article Archive output sample](docs/screenshots/news-site-article-archive.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
